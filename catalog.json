@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2026-12-28 22:14 WIB",
+  "updated_wib": "2026-12-28 22:52 WIB",
   "products": [
     {
       "no": "01",
@@ -17,6 +17,21 @@
         }
       ],
       "updated_wib": "2026-12-28 22:14 WIB"
+    },
+    {
+      "no": "02",
+      "id": "DROP_1228_2252",
+      "title": "Botol Tumbler Stainless 900ml Tahan Panas Dingin",
+      "price_rp": "63990",
+      "note": "Sering kehausan pas di jalan? Cobain tumbler 900ml ini yuk!",
+      "thumbnail": "thumbs/produk_02.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/8AYn0v9rZx"
+        }
+      ],
+      "updated_wib": "2026-12-28 22:52 WIB"
     }
   ]
 }
