@@ -1,6 +1,22 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "",
-  "products": []
+  "updated_wib": "2026-12-28 22:14 WIB",
+  "products": [
+    {
+      "no": "01",
+      "id": "DROP_1228_2213",
+      "title": "Jas Hujan Setelan MERUS Raincoat PVC 0.25 Anti Rembes",
+      "price_rp": "69902",
+      "note": "Lagi cari Jas Hujan Setelan MERUS Raincoat PVC 0.25 Anti Rembes? Tunggu dulu, cek 3 kelebihan ini sebelum beli!",
+      "thumbnail": "thumbs/produk_01.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/5VY1nP2p3T"
+        }
+      ],
+      "updated_wib": "2026-12-28 22:14 WIB"
+    }
+  ]
 }
