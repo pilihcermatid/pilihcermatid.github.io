@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2026-12-29 11:43 WIB",
+  "updated_wib": "2026-12-29 11:44 WIB",
   "products": [
     {
       "no": "01",
@@ -107,6 +107,21 @@
         }
       ],
       "updated_wib": "2026-12-29 11:43 WIB"
+    },
+    {
+      "no": "08",
+      "id": "DROP_1229_1144",
+      "title": "Jas Hujan Kangaroo Raincoat Anti Bocor Saku Kanguru",
+      "price_rp": "118272",
+      "note": "Bosen jas hujan gampang rembes pas lagi deras?",
+      "thumbnail": "thumbs/produk_08.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/4fyvgWR73F"
+        }
+      ],
+      "updated_wib": "2026-12-29 11:44 WIB"
     }
   ]
 }
