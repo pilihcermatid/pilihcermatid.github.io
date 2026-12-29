@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2026-12-29 11:45 WIB",
+  "updated_wib": "2026-12-29 21:53 WIB",
   "products": [
     {
       "no": "01",
@@ -95,10 +95,10 @@
     },
     {
       "no": "07",
-      "id": "DROP_1229_1143",
-      "title": "Eggel Terra 3 Max Bluetooth Speaker",
+      "id": "DROP_1229_2152",
+      "title": "Eggel Terra 3 Max Speaker Bluetooth Waterproof RGB",
       "price_rp": "999000",
-      "note": "Cari speaker outdoor yang bassnya nendang dan tahan air?",
+      "note": "Cari speaker bluetooth buat outdoor yang bassnya nendang?",
       "thumbnail": "thumbs/produk_07.jpg",
       "links": [
         {
@@ -106,7 +106,7 @@
           "url": "https://s.shopee.co.id/1qekJWsN50"
         }
       ],
-      "updated_wib": "2026-12-29 11:43 WIB"
+      "updated_wib": "2026-12-29 21:53 WIB"
     },
     {
       "no": "08",
