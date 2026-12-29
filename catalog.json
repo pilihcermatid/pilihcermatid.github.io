@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2026-12-29 11:38 WIB",
+  "updated_wib": "2026-12-29 11:39 WIB",
   "products": [
     {
       "no": "01",
@@ -32,6 +32,21 @@
         }
       ],
       "updated_wib": "2026-12-29 11:38 WIB"
+    },
+    {
+      "no": "03",
+      "id": "DROP_1229_1139",
+      "title": "Miniatur Sound System 6 Inch Bluetooth Karaoke",
+      "price_rp": "250000",
+      "note": "Beli miniatur sound system selengkap ini cuma 250 ribuan?",
+      "thumbnail": "thumbs/produk_03.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/4LM5I6xQ4V"
+        }
+      ],
+      "updated_wib": "2026-12-29 11:39 WIB"
     }
   ]
 }
