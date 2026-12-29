@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2026-12-29 11:44 WIB",
+  "updated_wib": "2026-12-29 11:45 WIB",
   "products": [
     {
       "no": "01",
@@ -122,6 +122,21 @@
         }
       ],
       "updated_wib": "2026-12-29 11:44 WIB"
+    },
+    {
+      "no": "09",
+      "id": "DROP_1229_1145",
+      "title": "Case AirPods Silikon Transparan Anti Bentur",
+      "price_rp": "13530",
+      "note": "Pernah gak sih AirPods kesayangan kalian lecet karena jatuh?",
+      "thumbnail": "thumbs/produk_09.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/70MqT3KhA0"
+        }
+      ],
+      "updated_wib": "2026-12-29 11:45 WIB"
     }
   ]
 }
