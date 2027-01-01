@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2027-01-01 22:27 WIB",
+  "updated_wib": "2027-01-01 23:36 WIB",
   "products": [
     {
       "no": "01",
@@ -152,6 +152,21 @@
         }
       ],
       "updated_wib": "2027-01-01 22:27 WIB"
+    },
+    {
+      "no": "11",
+      "id": "DROP_0101_2336",
+      "title": "Paket 3pcs Sarung Batik Motif Sarwon Katun Poly",
+      "price_rp": "78000",
+      "note": "Cuma 90 ribuan udah bisa dapet 3 sarung batik sebagus ini?",
+      "thumbnail": "thumbs/produk_11.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/4Vfb4Ndh7r"
+        }
+      ],
+      "updated_wib": "2027-01-01 23:36 WIB"
     }
   ]
 }
