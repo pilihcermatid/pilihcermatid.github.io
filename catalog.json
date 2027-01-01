@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2026-12-29 21:53 WIB",
+  "updated_wib": "2027-01-01 22:27 WIB",
   "products": [
     {
       "no": "01",
@@ -137,6 +137,21 @@
         }
       ],
       "updated_wib": "2026-12-29 11:45 WIB"
+    },
+    {
+      "no": "10",
+      "id": "DROP_0101_2226",
+      "title": "Lampu Bohlam LED Bulat 30 Watt Super Terang",
+      "price_rp": "4900",
+      "note": "Lampu rumah kalian sering putus dan boros listrik?",
+      "thumbnail": "thumbs/produk_10.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/5AvCHhIP0S"
+        }
+      ],
+      "updated_wib": "2027-01-01 22:27 WIB"
     }
   ]
 }
