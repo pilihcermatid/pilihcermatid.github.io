@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2027-01-02 11:22 WIB",
+  "updated_wib": "2027-01-02 11:35 WIB",
   "products": [
     {
       "no": "01",
@@ -272,6 +272,21 @@
         }
       ],
       "updated_wib": "2027-01-02 11:22 WIB"
+    },
+    {
+      "no": "19",
+      "id": "DROP_0102_1135",
+      "title": "Jas Hujan Setelan Jaket Celana Waterproof PVC Tebal OMG",
+      "price_rp": "85000",
+      "note": "Musim hujan datang, masih pakai jas hujan tipis yang gampang tembus?",
+      "thumbnail": "thumbs/produk_19.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2FJas-Hujan-OMG-Jaket-Celana-Resleting-Setelan-Tebal-Tahan-Air-100-Waterproof-High-Quality-i.45228360.784340928?&affiliate_id=11365002069&sub_id=jas_hujan_setelan_ja"
+        }
+      ],
+      "updated_wib": "2027-01-02 11:35 WIB"
     }
   ]
 }
