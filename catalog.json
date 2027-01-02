@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2027-01-02 16:04 WIB",
+  "updated_wib": "2027-01-02 16:23 WIB",
   "products": [
     {
       "no": "01",
@@ -302,6 +302,21 @@
         }
       ],
       "updated_wib": "2027-01-02 16:04 WIB"
+    },
+    {
+      "no": "21",
+      "id": "DROP_0102_1623",
+      "title": "Set Sikat Pembersih Multifungsi Warna Putih Abu",
+      "price_rp": "18000",
+      "note": "Sikat kamar mandi susah bersih dan bikin pegal?",
+      "thumbnail": "thumbs/produk_21.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2FSikat-pembersih-celah-lengkung-multifungsi-sikat-siku-kamar-mandi-keran-dapur-kecil-dan-praktis-i.1440253229.25793297172?&affiliate_id=11365002069&sub_id=sikat_pembersih_cela"
+        }
+      ],
+      "updated_wib": "2027-01-02 16:23 WIB"
     }
   ]
 }
