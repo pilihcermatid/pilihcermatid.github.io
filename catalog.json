@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2027-01-02 09:23 WIB",
+  "updated_wib": "2027-01-02 11:22 WIB",
   "products": [
     {
       "no": "01",
@@ -257,6 +257,21 @@
         }
       ],
       "updated_wib": "2027-01-02 09:23 WIB"
+    },
+    {
+      "no": "18",
+      "id": "DROP_0102_1122",
+      "title": "Baju Koko Kurta Pakistan Pria Lengan Panjang",
+      "price_rp": "85000",
+      "note": "Cari baju koko lengan panjang yang adem dan rapi?",
+      "thumbnail": "thumbs/produk_18.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2FKOKO-KURTA-PAKISTAN-LENGAN-PANJANG-i.455708848.6892283502?&affiliate_id=11365002069&sub_id=koko_kurta_pakistan"
+        }
+      ],
+      "updated_wib": "2027-01-02 11:22 WIB"
     }
   ]
 }
