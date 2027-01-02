@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2027-01-01 23:36 WIB",
+  "updated_wib": "2027-01-02 09:13 WIB",
   "products": [
     {
       "no": "01",
@@ -167,6 +167,21 @@
         }
       ],
       "updated_wib": "2027-01-01 23:36 WIB"
+    },
+    {
+      "no": "12",
+      "id": "DROP_0102_0913",
+      "title": "Tas Gym Duffel Anti Air Slot Sepatu Khusus",
+      "price_rp": "89000",
+      "note": "Bawa sepatu dan botol minum ke gym makin rapi pakai tas ini",
+      "thumbnail": "thumbs/produk_12.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2FTas-Travel-Tas-Duffel-Tas-Olahraga-Gym-Fitness-Organizer-Bag-Anti-Air-Ada-Tempat-Sepatu-Jinjing-i.328746729.40727162056?&affiliate_id=11365002069&sub_id=tas_gym_duffel_bag_s"
+        }
+      ],
+      "updated_wib": "2027-01-02 09:13 WIB"
     }
   ]
 }
