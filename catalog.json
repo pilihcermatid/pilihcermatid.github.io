@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2027-01-02 09:13 WIB",
+  "updated_wib": "2027-01-02 09:15 WIB",
   "products": [
     {
       "no": "01",
@@ -182,6 +182,21 @@
         }
       ],
       "updated_wib": "2027-01-02 09:13 WIB"
+    },
+    {
+      "no": "13",
+      "id": "DROP_0102_0915",
+      "title": "Tas Selempang Anti Air Outdoor Sport",
+      "price_rp": "55000",
+      "note": "Cari tas selempang anti air buat jalan malam atau gowes?",
+      "thumbnail": "thumbs/produk_13.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2FTas-Selempang-Multifungsi-Anti-Air-Bahan-Waterproof-i.1392034790.49855810962?&affiliate_id=11365002069&sub_id=tas_selempang_anti_a"
+        }
+      ],
+      "updated_wib": "2027-01-02 09:15 WIB"
     }
   ]
 }
