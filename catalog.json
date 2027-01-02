@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2027-01-02 09:15 WIB",
+  "updated_wib": "2027-01-02 09:17 WIB",
   "products": [
     {
       "no": "01",
@@ -197,6 +197,21 @@
         }
       ],
       "updated_wib": "2027-01-02 09:15 WIB"
+    },
+    {
+      "no": "14",
+      "id": "DROP_0102_0917",
+      "title": "Pashmina Silk Shimmer Gold Mewah",
+      "price_rp": "35000",
+      "note": "Cari pashmina silk shimmer yang mewah tapi tetap nyaman seharian?",
+      "thumbnail": "thumbs/produk_14.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2FRania-Style-Pashmina-Silk-Malay-Instan-Hijab-Kerudung-i.202004989.23217246729?&affiliate_id=11365002069&sub_id=hijab_pashmina_silk"
+        }
+      ],
+      "updated_wib": "2027-01-02 09:17 WIB"
     }
   ]
 }
