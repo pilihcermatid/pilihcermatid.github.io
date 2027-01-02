@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2027-01-02 09:21 WIB",
+  "updated_wib": "2027-01-02 09:23 WIB",
   "products": [
     {
       "no": "01",
@@ -242,6 +242,21 @@
         }
       ],
       "updated_wib": "2027-01-02 09:21 WIB"
+    },
+    {
+      "no": "17",
+      "id": "DROP_0102_0923",
+      "title": "Setelan Hoodie Fleece dan Jogger Abu Casual",
+      "price_rp": "125000",
+      "note": "Cari setelan abu yang empuk dan pas banget buat santai?",
+      "thumbnail": "thumbs/produk_17.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2FSet-Hoodie-Jogger-Fleece-Pria-Wanita-Setelan-Sweater-Celana-Tebal-Adem-Nyaman-i.1274248138.48955034019?&affiliate_id=11365002069&sub_id=setelan_oversized_fl"
+        }
+      ],
+      "updated_wib": "2027-01-02 09:23 WIB"
     }
   ]
 }
