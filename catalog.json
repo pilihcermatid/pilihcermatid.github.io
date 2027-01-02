@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2027-01-02 09:19 WIB",
+  "updated_wib": "2027-01-02 09:21 WIB",
   "products": [
     {
       "no": "01",
@@ -227,6 +227,21 @@
         }
       ],
       "updated_wib": "2027-01-02 09:19 WIB"
+    },
+    {
+      "no": "16",
+      "id": "DROP_0102_0921",
+      "title": "Ransel Lipat Outdoor Waterproof Tas Punggung Travel",
+      "price_rp": "65000",
+      "note": "Suka naik gunung tapi capek bawa tas berat?",
+      "thumbnail": "thumbs/produk_16.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2FTas-Ransel-Lipat-Gunung-Waterproof-17l-Ultralight-Foldable-Backpack-Tas-Punggung-Lipat-Outdoor-Hiking-Camping-Daypack-Ringan-Kuat-Material-Poliester-Nilon-Anti-Air-Water-Resistant-Tas-Cadangan-Traveling-Portable-Praktis-i.1020952188.47959159866?&affiliate_id=11365002069&sub_id=ransel_lipat_outdoor"
+        }
+      ],
+      "updated_wib": "2027-01-02 09:21 WIB"
     }
   ]
 }
