@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2027-01-02 09:17 WIB",
+  "updated_wib": "2027-01-02 09:19 WIB",
   "products": [
     {
       "no": "01",
@@ -212,6 +212,21 @@
         }
       ],
       "updated_wib": "2027-01-02 09:17 WIB"
+    },
+    {
+      "no": "15",
+      "id": "DROP_0102_0919",
+      "title": "Kaos Polos Oversize Katun Combed 24s Premium Tee",
+      "price_rp": "45000",
+      "note": "Cari kaos polos adem yang tidak mudah luntur?",
+      "thumbnail": "thumbs/produk_15.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2FKaos-OVERSIZE-24s-Cotton-Combed-100-katun-Kaos-Polos-Oversize-i.5662618.22338880255?&affiliate_id=11365002069&sub_id=kaos_polos_oversize"
+        }
+      ],
+      "updated_wib": "2027-01-02 09:19 WIB"
     }
   ]
 }
