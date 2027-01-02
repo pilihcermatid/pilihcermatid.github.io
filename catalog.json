@@ -1,7 +1,7 @@
 {
   "brand": "PilihCermat ID",
   "handle": "@pilihcermat_id",
-  "updated_wib": "2027-01-02 11:35 WIB",
+  "updated_wib": "2027-01-02 16:04 WIB",
   "products": [
     {
       "no": "01",
@@ -287,6 +287,21 @@
         }
       ],
       "updated_wib": "2027-01-02 11:35 WIB"
+    },
+    {
+      "no": "20",
+      "id": "DROP_0102_1604",
+      "title": "Lataya Maxy Crinkle Airflow Polos Rich Milo",
+      "price_rp": "95000",
+      "note": "Cari gamis polos yang adem dan anti ribet buat harian?",
+      "thumbnail": "thumbs/produk_20.jpg",
+      "links": [
+        {
+          "platform": "SHOPEE",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2FDress-maxy-lataya-Gamis-polos-Crinkle-airflow-i.397944357.21272063651?&affiliate_id=11365002069&sub_id=gamis_dress_wanita_c"
+        }
+      ],
+      "updated_wib": "2027-01-02 16:04 WIB"
     }
   ]
 }
